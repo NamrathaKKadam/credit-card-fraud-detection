@@ -37,6 +37,12 @@ This project implements a machine learning model to detect fraudulent credit car
 2. The trained model is saved as final_model.joblib.
 3. Use the model to predict new transactions.
 
+
+## Download Pre-trained Model
+
+The trained model can be downloaded [here](https://drive.google.com/your-model-link).
+
+
 ## Requirements
 
 pandas
